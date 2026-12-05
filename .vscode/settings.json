@@ -1,0 +1,8 @@
+{
+    "debug.javascript.defaultRuntimeExecutable": {
+        "pwa-node": "/Users/davidmatheson/.local/share/mise/shims/node"
+    },
+    "java.jdt.ls.java.home": "/Users/davidmatheson/.local/share/mise/installs/java/global",
+    "java.import.gradle.java.home": "/Users/davidmatheson/.local/share/mise/installs/java/global",
+    "python.defaultInterpreterPath": "/Users/davidmatheson/.local/share/mise/installs/python/3.15/bin/python"
+}
